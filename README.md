@@ -106,10 +106,10 @@ Windows 独立程序会按需管理通道。出现管理员权限提示时确认
 保存后可直接用名称定位：
 
 ```powershell
-.\iphone-gps.exe gps place save 湖南大学 --coord-system gcj02 28.169004 112.945261
-.\iphone-gps.exe gps set 湖南大学
+.\iphone-gps.exe gps place save 浅草寺 --coord-system gcj02 35.71488401550224, 139.7966438955983
+.\iphone-gps.exe gps set 浅草寺
 .\iphone-gps.exe gps place list
-.\iphone-gps.exe gps place delete 湖南大学
+.\iphone-gps.exe gps place delete 浅草寺
 ```
 
 从源码运行时，先安装 Python 3.11+、uv 并执行 `uv sync --locked --extra device`，然后将上述 `.\iphone-gps.exe` 替换为 `.\.venv\Scripts\python.exe -m iphone_gps.windows`。
